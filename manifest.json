@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.edition-forensic-lab",
+  "name": "Awesome-OS Forensic-Lab Edition Capability",
+  "version": "0.0.0-t3f83cda1.87a4cdc3.36bd6c72.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Hardened post-quantum forensic analysis workstation edition with cap-noqtis, cap-forensic (libcrimlab), and cap-rkanary.",
+  "kinds": [
+    "edition"
+  ],
+  "isolation": "section",
+  "kernelProfile": "hardened",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO",
+    "PROCESS_JOB_TREE"
+  ],
+  "provides": [
+    "edition.forensic-lab",
+    "edition.forensic-lab.profile",
+    "edition.forensic-lab.bootConfig",
+    "edition.forensic-lab.sealPolicy"
+  ],
+  "requires": [
+    "io.github.awesome-os.kernel-linux",
+    "io.github.awesome-os.cap-noqtis",
+    "io.github.awesome-os.cap-forensic",
+    "io.github.awesome-os.cap-rkanary",
+    "io.github.awesome-os.cap-scheduler",
+    "io.github.awesome-os.cap-updater",
+    "io.github.awesome-os.cap-recovery"
+  ],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "3f83cda1",
+    "signature": "87a4cdc3",
+    "impl": "36bd6c72"
+  }
+}

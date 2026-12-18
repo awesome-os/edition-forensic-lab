@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "edition": "edition-forensic-lab",
+  "kernelProfile": "hardened",
+  "telemetry": {
+    "enabled": false,
+    "crashReports": false,
+    "usageMetrics": false
+  },
+  "chainOfCustody": {
+    "verificationEnabled": true,
+    "requireSignedManifest": true,
+    "auditLogImmutable": true
+  },
+  "evidenceMountDefaults": {
+    "readOnly": true,
+    "noExec": true,
+    "noSuid": true,
+    "noDev": true,
+    "noAtime": true,
+    "mountFlags": [
+      "ro",
+      "noexec",
+      "nosuid",
+      "nodev",
+      "noatime"
+    ]
+  },
+  "sealPolicy": {
+    "provider": "io.github.awesome-os.cap-noqtis",
+    "signatureAlgorithm": "ML-DSA-65",
+    "fipsStandard": "FIPS 204",
+    "digestAlgorithms": [
+      "SHA-256",
+      "SHA3-256"
+    ],
+    "dualDigestRequired": true,
+    "verifyOnIngest": true,
+    "verifyOnExport": true,
+    "rejectUnsignedCapsules": true
+  },
+  "capabilities": [
+    "io.github.awesome-os.cap-noqtis",
+    "io.github.awesome-os.cap-forensic",
+    "io.github.awesome-os.cap-rkanary",
+    "io.github.awesome-os.cap-scheduler",
+    "io.github.awesome-os.cap-updater",
+    "io.github.awesome-os.cap-recovery"
+  ],
+  "bootCmdlineFlags": [
+    "lockdown=confidentiality",
+    "iommu=force",
+    "slab_nomerge",
+    "init_on_alloc=1",
+    "init_on_free=1",
+    "page_alloc.shuffle=1",
+    "pti=on",
+    "vsyscall=none",
+    "debugfs=off",
+    "audit=1",
+    "audit_backlog_limit=8192"
+  ]
+}
