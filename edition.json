@@ -39,7 +39,25 @@
     "verifyOnExport": true,
     "rejectUnsignedCapsules": true
   },
+  "shellPreset": {
+    "shellMode": "win311",
+    "theme": "high-contrast",
+    "windowManager": "io.github.awesome-os.cap-wm",
+    "desktopShell": "io.github.awesome-os.cap-desktop",
+    "readOnlyEvidenceMode": true,
+    "pinnedApps": [
+      "File Integrity Checker",
+      "Label Auditor",
+      "cap-forensic",
+      "cap-rkanary",
+      "cap-pacwiz",
+      "Terminal",
+      "Everyday Guides"
+    ]
+  },
   "capabilities": [
+    "io.github.awesome-os.cap-wm",
+    "io.github.awesome-os.cap-desktop",
     "io.github.awesome-os.cap-noqtis",
     "io.github.awesome-os.cap-forensic",
     "io.github.awesome-os.cap-rkanary",

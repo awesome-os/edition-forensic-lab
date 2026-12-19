@@ -1,6 +1,6 @@
 {
   "name": "@awesome-os/edition-forensic-lab",
-  "version": "0.0.0-t3f83cda1.87a4cdc3.36bd6c72.0",
+  "version": "0.0.0-t85cc9193.4e678c01.f9a723b1.0",
   "type": "module",
   "description": "Awesome-OS Forensic-Lab Edition — Hardened post-quantum forensic analysis workstation with cap-noqtis, cap-forensic (libcrimlab), and cap-rkanary.",
   "exports": {

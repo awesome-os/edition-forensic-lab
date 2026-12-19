@@ -40,6 +40,15 @@ export interface ForensicLabSealPolicy {
   readonly rejectUnsignedCapsules: boolean;
 }
 
+export interface ForensicLabShellPreset {
+  readonly shellMode: string;
+  readonly theme: string;
+  readonly windowManager: string;
+  readonly desktopShell: string;
+  readonly readOnlyEvidenceMode: boolean;
+  readonly pinnedApps: readonly string[];
+}
+
 export interface ForensicLabProfile {
   readonly id: 'io.github.awesome-os.edition-forensic-lab';
   readonly edition: 'edition-forensic-lab';
@@ -49,6 +58,7 @@ export interface ForensicLabProfile {
   readonly chainOfCustody: ChainOfCustodyPolicy;
   readonly evidenceMountDefaults: EvidenceMountDefaults;
   readonly sealPolicy: ForensicLabSealPolicy;
+  readonly shellPreset: ForensicLabShellPreset;
   readonly includedCapabilities: readonly string[];
 }
 
@@ -67,6 +77,7 @@ interface RawEditionCatalog {
   readonly chainOfCustody: ChainOfCustodyPolicy;
   readonly evidenceMountDefaults: EvidenceMountDefaults;
   readonly sealPolicy: ForensicLabSealPolicy;
+  readonly shellPreset: ForensicLabShellPreset;
   readonly capabilities: readonly string[];
   readonly bootCmdlineFlags: readonly string[];
 }
@@ -92,6 +103,10 @@ export const FORENSIC_LAB_PROFILE: ForensicLabProfile = Object.freeze({
   sealPolicy: Object.freeze({
     ...catalog.sealPolicy,
     digestAlgorithms: freezeArray(catalog.sealPolicy.digestAlgorithms),
+  }),
+  shellPreset: Object.freeze({
+    ...catalog.shellPreset,
+    pinnedApps: freezeArray(catalog.shellPreset.pinnedApps),
   }),
   includedCapabilities: freezeArray(catalog.capabilities),
 });

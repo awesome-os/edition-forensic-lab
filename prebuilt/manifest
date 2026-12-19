@@ -1,12 +1,12 @@
 # Release OCI layers for awesome-os/edition-forensic-lab (data-only, SHA-256 pinned)
-# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-tecc13dbc.b5386b50.36bd6c72.0
-abi=ecc13dbc
-signature=b5386b50
-impl=36bd6c72
-version=0.0.0-tecc13dbc.b5386b50.36bd6c72.0
-release=https://github.com/awesome-os/edition-forensic-lab/releases/download/v0.0.0-tecc13dbc.b5386b50.36bd6c72.0
-source_commit=6843d2de5e6b0b7e90e3e0ba29bc4caf4f003e3a
-win32_x86_64=e16e7157b6eec0806b2886596741756202ec91be47ce16285cdd2fee860812e3
-linux_x86_64=e16e7157b6eec0806b2886596741756202ec91be47ce16285cdd2fee860812e3
-linux_aarch64=e16e7157b6eec0806b2886596741756202ec91be47ce16285cdd2fee860812e3
-darwin_arm64=e16e7157b6eec0806b2886596741756202ec91be47ce16285cdd2fee860812e3
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t85cc9193.4e678c01.f9a723b1.0
+abi=85cc9193
+signature=4e678c01
+impl=f9a723b1
+version=0.0.0-t85cc9193.4e678c01.f9a723b1.0
+release=https://github.com/awesome-os/edition-forensic-lab/releases/download/v0.0.0-t85cc9193.4e678c01.f9a723b1.0
+source_commit=22d70b460cfbf1dc9491bbeec859f4087c23593f
+win32_x86_64=86c9dfe400f9e41071f7d6d27ab17852c759fd5aa3d90fff9355810c0b45278b
+linux_x86_64=86c9dfe400f9e41071f7d6d27ab17852c759fd5aa3d90fff9355810c0b45278b
+linux_aarch64=86c9dfe400f9e41071f7d6d27ab17852c759fd5aa3d90fff9355810c0b45278b
+darwin_arm64=86c9dfe400f9e41071f7d6d27ab17852c759fd5aa3d90fff9355810c0b45278b

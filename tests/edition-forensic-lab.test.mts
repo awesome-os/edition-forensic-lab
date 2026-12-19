@@ -38,6 +38,8 @@ test('FORENSIC_LAB_PROFILE enforces hardened kernel, zero telemetry, read-only m
   assert.ok(FORENSIC_LAB_PROFILE.evidenceMountDefaults.mountFlags.includes('noexec'));
 
   const expectedCapabilities = [
+    'io.github.awesome-os.cap-wm',
+    'io.github.awesome-os.cap-desktop',
     'io.github.awesome-os.cap-noqtis',
     'io.github.awesome-os.cap-forensic',
     'io.github.awesome-os.cap-rkanary',
@@ -48,6 +50,22 @@ test('FORENSIC_LAB_PROFILE enforces hardened kernel, zero telemetry, read-only m
     'io.github.awesome-os.cap-recovery',
   ];
   assert.deepEqual(FORENSIC_LAB_PROFILE.includedCapabilities, expectedCapabilities);
+  assert.deepEqual(FORENSIC_LAB_PROFILE.shellPreset, {
+    shellMode: 'win311',
+    theme: 'high-contrast',
+    windowManager: 'io.github.awesome-os.cap-wm',
+    desktopShell: 'io.github.awesome-os.cap-desktop',
+    readOnlyEvidenceMode: true,
+    pinnedApps: [
+      'File Integrity Checker',
+      'Label Auditor',
+      'cap-forensic',
+      'cap-rkanary',
+      'cap-pacwiz',
+      'Terminal',
+      'Everyday Guides',
+    ],
+  });
   assert.equal(getForensicLabProfile(), FORENSIC_LAB_PROFILE);
 });
 
@@ -92,6 +110,8 @@ test('Capability manifest, runtime entrypoint, and prebuilt/manifest conform to 
   assert.deepEqual(capabilityManifest.kinds, ['edition']);
   assert.deepEqual(capabilityManifest.requires, [
     'io.github.awesome-os.kernel-linux',
+    'io.github.awesome-os.cap-wm',
+    'io.github.awesome-os.cap-desktop',
     'io.github.awesome-os.cap-noqtis',
     'io.github.awesome-os.cap-forensic',
     'io.github.awesome-os.cap-rkanary',
