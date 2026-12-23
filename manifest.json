@@ -43,5 +43,9 @@
     "abi": "85cc9193",
     "signature": "4e678c01",
     "impl": "f9a723b1"
-  }
+  },
+  "zone": "product",
+  "plane": null,
+  "specialize": false,
+  "defaultProfile": "x86_64-v3-b8g_v1@dispatch"
 }
